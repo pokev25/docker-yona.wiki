@@ -65,7 +65,9 @@ yona init
 ```
 
 **최초 1회 실행 시에는 DB접속을 할 수 없기 때문에 중지됩니다.**
-vi conf/application.conf 
+```
+vi YONA_HOME/conf/application.conf 
+```
 DB접속 정보를 입력 후 컨테이너를 다시 실행 시키면 정상적으로 구동되며
 문제점은 log를 확인하면서 수정합니다.
 
