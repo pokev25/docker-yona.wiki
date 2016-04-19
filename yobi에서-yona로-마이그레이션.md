@@ -11,5 +11,3 @@ docker-yobi를 사용중인 경우
 5. 관리자로 접속후 백업받은 데이터를 import 하면 끝!
 
 
-ps  docker images를 해보면 이름 없는 이미지들이 있을 수 있습니다. 
-
