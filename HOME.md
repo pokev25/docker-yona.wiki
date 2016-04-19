@@ -1,3 +1,6 @@
+## DB 준비
+[yona](https://github.com/yona-projects/yona)프로젝트의 설명을 참고하여 준비 합니다.
+
 ## 설정
 
 `config.sh` 파일을 열어서 필요한 정보를 수정합니다.
@@ -60,6 +63,12 @@ bash shell/yona.sh init
 ```
 yona init
 ```
+
+**최초 1회 실행 시에는 DB접속을 할 수 없기 때문에 중지됩니다.**
+vi conf/application.conf 
+DB접속 정보를 입력 후 컨테이너를 다시 실행 시키면 정상적으로 구동되며
+문제점은 log를 확인하면서 수정합니다.
+
 
 ### 2. 컨테이너 실행
 컨테이너가 실행했던 적이 있다면 캐시에 있는 정보를 불러와 빠르게 다시 시작하기 위해 **start** 옵션을 사용합니다.
