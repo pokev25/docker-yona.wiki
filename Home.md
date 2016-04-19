@@ -1,3 +1,5 @@
+## 설정
+
 `config.sh` 파일을 열어서 필요한 정보를 수정합니다.
 
 만약 기존의 yona를 사용하고 있다면 `YONA_HOME`의 경로를 기존의 프로젝트 경로로 지정합니다.
@@ -28,4 +30,113 @@ DOCKER_CONTAINER_PORT="9000"
 YONA_OPT="-Xmx2048m -Xms1024m"
 ############################################################
 ```
+## 이미지 생성 빌드
 
+### 1. 풀 패키지 이미지 생성
+
+**shell/config.sh** 에서 정의한 풀 패키지 이미지를 생성하기 위해 **build** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh build
+```
+```
+./shell/yona build
+```
+```
+yona build
+```
+
+## 컨테이너 실행
+
+### 1. 컨테이너 초기 실행
+**shell/config.sh** 에서 정의한 컨테이너를 초기 실행하기 위해 **init** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh init
+```
+```
+./shell/yona init
+```
+```
+yona init
+```
+
+### 2. 컨테이너 실행
+컨테이너가 실행했던 적이 있다면 캐시에 있는 정보를 불러와 빠르게 다시 시작하기 위해 **start** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh start
+```
+```
+./shell/yona start
+```
+```
+yona start
+```
+
+### 3. 컨테이너 재실행
+컨테이너가 실행되고 있을 때 컨테이너를 다시 실행하기 위해 **restart** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh restart
+```
+```
+./shell/yona restart
+```
+```
+yona restart
+```
+
+## 컨테이너 중지
+
+컨테이너가 실행되고 있을 때 컨테이너를 중지하기 위해 **stop** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh stop
+```
+```
+./shell/yona.sh stop
+```
+```
+yona stop
+```
+
+## 컨테이너 삭제
+
+캐시에 있는 컨테이너를 모두 삭제하기 위해 **rm** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh rm
+```
+```
+./shell/yona rm
+```
+```
+yona rm
+```
+
+## 컨테이너 내부 접속
+컨테이너가 실행되고 있을 때 컨테이너에 접속하기 위해 **exec** 옵션을 사용합니다. 컨테이너 내부에 bash 쉘로 들어가게 됩니다.
+
+```
+bash shell/yona.sh exec
+```
+```
+./shell/yona exec
+```
+```
+yona exec
+```
+
+## 컨테이너 로그 출력
+컨테이너의 로그를 확인하기 위해서 **log** 옵션을 사용합니다.
+
+```
+bash shell/yona.sh log
+```
+```
+./shell/yona log
+```
+```
+yona log
+```
